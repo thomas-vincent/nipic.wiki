@@ -5,4 +5,4 @@ See:
 
 To extract all subcortical structures for some given subjects:
 
-`sub2srf -s <list of subjects or text file with 1 subject per line>`
+`aseg2srf -s <list of subjects or text file with 1 subject per line>`
