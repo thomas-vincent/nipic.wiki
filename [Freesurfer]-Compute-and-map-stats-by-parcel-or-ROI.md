@@ -1,4 +1,48 @@
-Default outputs of `recon-all` comprise surfaces of
+# Surface outputs of `recon-all`
+
+## Cortical
+
+* surf/?h.white : inner surface, between gray and white matter
+* surf/?h.pial  : outer surface, gyral contour
+
+A given vertex in a given cortical mesh is aligned to a corresponding vertex in the other cortical meshes. 
+So we can load the same annotation file on both surfaces.
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces.png" height="400">
+
+Vertex-wise morphometrics descriptors can be mapped on these surfaces, using "Overlay" under Freeview.
+
+* surf/?h.thickness : thickness of the cortical ribon at each vertex (mm).
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_thickness.png" height="250">
+
+* surf/?h.sulc : distance (depth) between each vertex and virtual middle cortical surface (mm).
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_sulc.png" height="250">
+
+* surf/?h.curvature : curvature index (no unit) of the surface at each vertex. Positive is convex, negative is concave.
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_curvature.png" height="250">
+
+* surf/?h.volume : volume around each vertex (element surface times thickness). Maybe not very informative since it is very local and depends on the mesh resolution. 
+
+Surfaces can be annotated to show partitioning into regions of interest (parcellation / atlas). 
+See [https://surfer.nmr.mgh.harvard.edu/fswiki/CorticalParcellation](https://surfer.nmr.mgh.harvard.edu/fswiki/CorticalParcellation).
+
+Annotation data files are located in the label/ subfolder. To display one atlas over a given surface, use "Annotation" in Freeview.
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_aparc_a2009s.png" height="250">
+
+## Sub-cortical
+
+`recon-all` does not automatically provide meshes of subcortical structures, only segmented volumes: mri/aseg.mgz. See this [this wiki's page](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Get-surfaces-of-subcortical-structures) to generate them.
+
+# ROI-based descriptors
+
+While performing inter-subject or group comparisons, working in the vertex space faces the problem of aligning all subjects together. It is possible to do it via spatial normalization, where the surface of every surface are wrapped and remeshed onto a template so that any given vertex of one subject is aligned to the other subjects.
+However, this wrapping procedure involves geometrical deformations that may compromise morphometric measures.
+
+A safer choice would be to stay in the native space of each subject, ie not to perform spatial normalization and make comparison between landmark regions. To do so, each subject's anatomy undergoes a parcellation process to delineate known anatomical structures from a given atlas. Then region-specific morphometric descriptors are computed and can be compared across subjects.     
 
 There is a matlab function to do that:
 [https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/)
