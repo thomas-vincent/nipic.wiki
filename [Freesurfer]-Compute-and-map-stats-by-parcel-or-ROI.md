@@ -35,16 +35,20 @@ Annotation data files are located in the label/ subfolder. To display one atlas 
 
 ## Sub-cortical
 
-`recon-all` does not automatically provide meshes of subcortical structures, only segmented volumes: mri/aseg.mgz. See this [this wiki's page](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Get-surfaces-of-subcortical-structures) to generate them.
+`recon-all` does not automatically provide meshes of subcortical structures, only a segmented volume: mri/aseg.mgz. See this [this wiki's page](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Get-surfaces-of-subcortical-structures) to generate them.
 
 # ROI-based descriptors
 
-While performing inter-subject or group comparisons, working in the vertex space faces the problem of aligning all subjects together. It is possible to do it via spatial normalization, where the surface of every surface are wrapped and remeshed onto a template so that any given vertex of one subject is aligned to the other subjects.
-However, this wrapping procedure involves geometrical deformations that may compromise morphometric measures.
+While performing inter-subject or group comparisons, working in the vertex space faces the problem of aligning all subjects together. It is classically performed via spatial normalization, where the surface of every subject is wrapped and remeshed onto a template. Then any given vertex is aligned across subjects, ie it corresponds to the same normalized location.
+However, the wrapping procedure involves geometrical deformations that may compromise morphometric measures.
 
-A safer choice would be to stay in the native space of each subject, ie not to perform spatial normalization and make comparison between landmark regions. To do so, each subject's anatomy undergoes a parcellation process to delineate known anatomical structures from a given atlas. Then region-specific morphometric descriptors are computed and can be compared across subjects.     
+A safer choice would be to stay in the native space of each subject, ie not to perform spatial normalization and make the comparison between landmark regions. To do so, each subject's anatomy undergoes a parcellation process to delineate known anatomical structures from a given atlas. Then region-specific morphometric descriptors are computed and can be compared across subjects. 
+Note that the parcellation process may also involve a normalization step to wrap the given atlas.
+TODO: clarify all this.  
+
+# Surface mapping of ROI-based descriptors
 
 There is a matlab function to do that:
 [https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/)
 
-But it does not handle sub cortical structures (TODO)
+But it does not handle sub cortical structures (TODO).
