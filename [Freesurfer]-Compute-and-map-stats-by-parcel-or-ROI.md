@@ -49,6 +49,4 @@ TODO: clarify all this.
 # Surface mapping of ROI-based descriptors
 
 There is a matlab function to do that:
-[https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/)
-
-But it does not handle sub cortical structures (TODO).
+[https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/). But it does not handle sub cortical structures (TODO).
