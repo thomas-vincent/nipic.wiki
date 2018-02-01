@@ -7,4 +7,6 @@ It takes a list of subjects as input and produces the following files in subfold
 
 By default, all sub-cortical structures are processed, except for the ventricules. The options --labels can be used to specify the indexes of the structures to extract.
  
-The annotation file file, similar to ?h.aparc.annot could not be forged so that we conveniently have the structure labels in freeview. Indeed the .annot is undocumented and quite difficult to understand. There is a function `nibabel.freesurfer.write_annot` but it's not fully functional.
+The annotation file file, similar to ?h.aparc.annot could not be forged so that we conveniently have the structure labels in freeview. Indeed the .annot is undocumented and quite difficult to understand. There is a function [`nibabel.freesurfer.write_annot`](https://github.com/nipy/nibabel/blob/ee4ce2a646cd49ea382d24f73e58b429d4795a49/nibabel/freesurfer/io.py#L375) but it's not fully functional. See this [thread](https://github.com/nipy/nibabel/issues/535).
+
+Finally, note that meshes produced here are not well registered onto the MRI by anatomist (using the nifti brain file obtained via `mri_convert mri/brain.mgz mri/brain.nii`). The coordinate system is either not well written by freesurfer while exporting or not well read by anatomist.
