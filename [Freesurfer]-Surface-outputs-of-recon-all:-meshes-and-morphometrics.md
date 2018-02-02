@@ -32,10 +32,13 @@ Annotation data files are located in the label/ subfolder. To display one atlas 
 <img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_aparc_a2009s.png" height="250">
 
 Parcel-wise morphometrics data files are located in `stats/` subfolder. Each file is in plain text format:
-`?h.aparc.stats`, `?h.aparc.a2009s.stats`, `?h.aparc.DKTatrlas.stats` (one for each parcellation). There is also `?h.aparc.pial.stats` TOCHECK.
+`?h.aparc.stats`, `?h.aparc.a2009s.stats`, `?h.aparc.DKTatrlas.stats` (one for each parcellation). There is also `?h.aparc.pial.stats` TOCHECK. Each file contains a table with various morphometrics (NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd) for each structure in the associated parcellation. 
 These stats cannot be directly mapped using Freeview. The script [gen_mappable_cortical_parcel_stats.py](https://github.com/thomas-vincent/nipic/blob/master/sandbox/freesurfer_helpers/gen_mappable_cortical_parcel_stats.py) does that.
 
 <img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_aparc_a2009s_thickness.png" height="250">
+
+Note also that there is a matlab function:
+[https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/). But it does not handle sub cortical structures. For such template-based representation, it would more convenient to forge a nice SVG template and tweak it with a script to show specific results (TODO).
 
 # Sub-cortical structures
 
@@ -56,5 +59,3 @@ TODO: clarify all this.
 
 # Surface mapping of ROI-based descriptors
 
-There is a matlab function to do that:
-[https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/](https://developmentalimagingmcri.github.io/freesurfer_statsurf_display/). But it does not handle sub cortical structures (TODO).
