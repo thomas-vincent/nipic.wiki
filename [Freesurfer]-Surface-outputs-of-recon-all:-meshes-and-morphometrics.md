@@ -31,6 +31,12 @@ Annotation data files are located in the label/ subfolder. To display one atlas 
 
 <img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_aparc_a2009s.png" height="250">
 
+Parcel-wise morphometrics data files are located in `stats/` subfolder. Each file is in plain text format:
+`?h.aparc.stats`, `?h.aparc.a2009s.stats`, `?h.aparc.DKTatrlas.stats` (one for each parcellation). There is also `?h.aparc.pial.stats` TOCHECK.
+These stats cannot be directly mapped using Freeview. The script [gen_mappable_cortical_parcel_stats.py](https://github.com/thomas-vincent/nipic/blob/master/sandbox/freesurfer_helpers/gen_mappable_cortical_parcel_stats.py) does that.
+
+<img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_cortical_surfaces_aparc_a2009s_thickness.png" height="250">
+
 # Sub-cortical structures
 
 `recon-all` does not automatically provide meshes of subcortical structures, only a segmented volume: mri/aseg.mgz. See this [this wiki's page](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Get-surfaces-of-subcortical-structures) to generate them, as well as corresponding mappable morphometrics.
