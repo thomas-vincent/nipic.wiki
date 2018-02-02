@@ -57,5 +57,3 @@ A safer choice would be to stay in the native space of each subject, ie not to p
 Note that the parcellation process may also involve a normalization step to wrap the given atlas.
 TODO: clarify all this.  
 
-# Surface mapping of ROI-based descriptors
-
