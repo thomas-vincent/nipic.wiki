@@ -48,7 +48,7 @@ Volumetry of sub-cortical structures (front view):
 <img src="https://raw.githubusercontent.com/thomas-vincent/nipic/master/images/freesurfer_subcortical_surfaces_volumetry.png" height="300">
 
 
-# ROI-based descriptors
+# ROI-based vs vertex-based descriptors
 
 While performing inter-subject or group comparisons, working in the vertex space faces the problem of aligning all subjects together. It is classically performed via spatial normalization, where the surface of every subject is wrapped and remeshed onto a template. Then any given vertex is aligned across subjects, ie it corresponds to the same normalized location.
 However, the wrapping procedure involves geometrical deformations that may compromise morphometric measures.
