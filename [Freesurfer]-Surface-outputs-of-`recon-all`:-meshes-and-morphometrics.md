@@ -54,6 +54,9 @@ Generate a plot of cortical thickness with a right side-view::
 
 `freeview -f surf/lh.pial:overlay=surf/lh.aparc.a2009s.ThickAvg:overlay_color=colorwheel,inverse:overlay_threshold=1.5,3.2 -f SYN_MTL_001_T0/surf/rh.pial:overlay=surf/rh.aparc.a2009s.ThickAvg:overlay_color=colorwheel,inverse:overlay_threshold=1.5,3.2 --layout 1 --viewport 3d --colorscale --zoom 1.5 --viewsize 1000 1000 --nocursor --hide-3d-slices -cam azimuth 180 --screenshot cortical_thickness_right.png`
 
+This is a bit tedious and also the centering and zooming of the mesh on the final plot is difficult to control.
+Freeview is more intended to use interactively. To produce plots non-interactively, eg. inside a script, Pysurfer is more suitable.
+
 # ROI-based vs vertex-based descriptors
 
 While performing inter-subject or group comparisons, working in the vertex space faces the problem of aligning all subjects together. It is classically performed via spatial normalization, where the surface of every subject is wrapped and remeshed onto a template. Then any given vertex is aligned across subjects, ie it corresponds to the same normalized location.
