@@ -8,4 +8,4 @@ Dependencies:
 - [python](https://www.python.org/) : language for packages that process neuroimaging data, scripting
 - [nibabel](http://nipy.org/nibabel/) : neuroimaging data manipulation (nifti & gifti), `pip install --user nibabel`
 - [freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall) : MRI processing (segmentation, morphometry)
-- [pysurfer](https://pysurfer.github.io/) : plots generation `pip install --user mayavi pysurfer`
+- [pysurfer](https://pysurfer.github.io/) : plots generation `pip install --user vtk mayavi pysurfer`
