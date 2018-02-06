@@ -1,5 +1,5 @@
 For quality checks, it is recommended to visually inspect acquired MRI data before processing. 
-This allows to check for major artifacts, orientation issues, contrast inversions, etc.
+This allows to spot major artifacts, orientation issues, contrast inversions, etc.
 
 From 3D MRI data, the following images are generated:
 - axial, coronal and sagittal views taken at the center of the volume
@@ -13,5 +13,6 @@ Usage::
                                  --mip_axes <LIST_OF_AXES>
                                  --4d_reductions <LIST_OF_REDUCTORS>]
 
+Output file names are the original base names with suffixes: `<orig_bfn>[_<reductor>]_<slice_def_or_mip>_<axis>.png`
 
 
