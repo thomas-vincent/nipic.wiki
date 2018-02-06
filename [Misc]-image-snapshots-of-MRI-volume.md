@@ -15,4 +15,6 @@ Usage::
 
 Output file names are the original base names with suffixes: `<orig_bfn>[_<reductor>]_<slice_def_or_mip>_<axis>.png`
 
+Some [very useful notes](http://nipy.org/nibabel/coordinate_systems.html) on affine transforms.
+
 
