@@ -5,6 +5,7 @@
 - [nibabel](http://nipy.org/nibabel/) : neuroimaging data manipulation (nifti & gifti), `pip install --user nibabel`
 - [freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall) : MRI processing (segmentation, morphometry)
 - [pysurfer](https://pysurfer.github.io/) : plots generation `pip install --user vtk mayavi pysurfer`
+- [dipy](http://nipy.org/dipy/index.html) : process DTI data `pip install --user dipy`
 
 ## Misc
 
