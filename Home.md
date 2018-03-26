@@ -13,5 +13,5 @@
 
 ## Freesurfer documentation and extra tools:
 + [Surface outputs of recon all: meshes and morphometrics](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Surface-outputs-of-recon-all:-meshes-and-morphometrics)
-* [Extract surfaces of subcortical structures](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Get-surfaces-of-subcortical-structures)
+* [Extract surfaces of subcortical structures](https://github.com/thomas-vincent/nipic/wiki/%5BFreesurfer%5D-Surface-outputs-of-%60recon-all%60:-meshes-and-morphometrics)
 
